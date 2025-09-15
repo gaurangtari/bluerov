@@ -1,0 +1,2 @@
+joystick_controller==1.2.2
+pygame==2.1.0

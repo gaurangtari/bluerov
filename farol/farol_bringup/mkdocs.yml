@@ -1,0 +1,6 @@
+site_name: Bringup System
+
+nav:
+  - Documentation: "README.md"
+  - Nodes:
+    - farol_bringup: "farol_bringup.md"

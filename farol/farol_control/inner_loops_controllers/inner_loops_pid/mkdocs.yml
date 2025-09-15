@@ -1,0 +1,7 @@
+site_name: PID Inner-loops
+
+nav:
+  - Overview: "README.md"
+  - Nodes:
+    - inner_loops_pid: "inner_loops_pid.md"
+  - Theory: "theory.md"

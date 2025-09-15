@@ -1,0 +1,8 @@
+site_name: Sensor Fusion - Kalman Filter
+
+nav:
+  - Overview: "README.md"
+  - Nodes:
+    - filter: "filter.md"
+  - Theory: "theory.md"
+  - Developer Notes: "developer_notes.md"

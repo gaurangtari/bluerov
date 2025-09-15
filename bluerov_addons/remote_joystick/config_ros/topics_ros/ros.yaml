@@ -1,0 +1,24 @@
+node_frequency: 5 #Hz
+
+remote_joystick:
+  topics:
+    # data to be published by the controller to MQTT
+    publishers:
+      # Heading-rate
+      yaw_rate: "/bluerov_heavy0/ref/yaw_rate"
+      
+      # Surge
+      surge: "/bluerov_heavy0/ref/surge"
+      
+      # Sway
+      sway: "/bluerov_heavy0/ref/sway"
+      
+      # Heave
+      heave: "/bluerov_heavy0/ref/heave"
+
+      # Gimbal
+      gimbal: "/bluerov_heavy0/gimbal_angle"
+
+    services:
+      # Lights
+      lights: "/bluerov_heavy0/set_lights"
